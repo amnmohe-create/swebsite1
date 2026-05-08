@@ -1,0 +1,45 @@
+body {
+    background-color: #431e1e;
+    font-family: Arial;
+}
+.title {
+    text-align: center;
+    margin: 20px;
+    color: #000000;
+}
+table {
+    width: 50%;
+    margin: 20px auto;
+    background: rgb(6, 6, 6);
+    color: #ccc;
+}
+td {
+    padding: 10px;
+}
+.logo-cell {
+    text-align: center;
+    background-color: #010101;
+}
+
+.logo-cell img {
+    width: 60px;
+}
+.title {
+    text-align: center;
+    color: white;        
+    font-size: 30px;
+}
+
+input[type="submit"] {
+    background-color: #4a5051;   
+}
+.inscription a {
+    color: rgb(253, 252, 249);
+    text-decoration: none;
+    font-weight: bold;
+}
+.logo-cell img {
+    width: 120px;       
+    height: 120px;
+    object-fit: cover;
+}

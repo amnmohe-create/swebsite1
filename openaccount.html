@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="openaccount.css">
+    <title>open an account</title>
+</head>
+<body>
+    <div class="header">
+        <span>AMINE STORE</span>
+    </div>
+    <div class="nav-bar">
+        <a href="index.html">Accueil</a>
+        <a href="login.html">Connexion</a>
+    </div>
+
+    <form action="openaccount.php" method="POST" onsubmit="return verifierFormulaire()">
+    <table border="0">
+        <tr>
+            <td>Nom :</td>
+            <td><input type="text" name="No_clt" id="nom"></td>
+        </tr>
+        <tr>
+            <td>Prénom :</td>
+            <td><input type="text" name="Pno_clt" id="prenom"></td>
+        </tr>
+        <tr>
+            <td>Age :</td>
+            <td><input type="number" name="Age_clt" id="age"></td>
+        </tr>
+        <tr>
+            <td>Wilaya :</td>
+            <td>
+                <select name="Wil_clt" id="wilaya">
+                    <option>Setif</option>
+                    <option>Alger</option>
+                    <option>Oran</option>
+                    <option>Constantine</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Téléphone :</td>
+            <td><input type="text" name="Tel_clt" id="telephone"></td>
+        </tr>
+        <tr>
+            <td>Adresse :</td>
+            <td><textarea name="Adr_clt" id="adresse"></textarea></td>
+        </tr>
+        <tr>
+            <td>Email :</td>
+            <td><input type="email" name="Mail_clt" id="email"></td>
+        </tr>
+        <tr>
+            <td>Mot de passe :</td>
+            <td><input type="password" name="Mot_clt" id="password"></td>
+        </tr>
+        <tr>
+            <td>Confirmer :</td>
+            <td><input type="password" id="confirm"></td>
+        </tr>
+        <tr>
+            <td>Gender :</td>
+            <td>
+                <input type="radio" name="Sexe_clt" value="Homme"> Homme
+                <input type="radio" name="Sexe_clt" value="Femme"> Femme
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="buttons">
+                <input type="submit" value="Envoyer">
+                <input type="reset" value="Effacer">
+            </td>
+        </tr>
+    </table>
+    </form>
+
+    <script>
+        function verifierFormulaire() {
+            var nom     = document.getElementById("nom").value;
+            var prenom  = document.getElementById("prenom").value;
+            var age     = document.getElementById("age").value;
+            var email   = document.getElementById("email").value;
+            var pass    = document.getElementById("password").value;
+            var confirm = document.getElementById("confirm").value;
+
+            if(nom=="" || prenom=="" || age=="" || email=="" || pass=="" || confirm==""){
+                alert("Veuillez remplir tous les champs !");
+                return false;
+            }
+            if(age < 18){
+                alert("Vous devez avoir au moins 18 ans !");
+                return false;
+            }
+            if(pass != confirm){
+                alert("Les mots de passe ne correspondent pas !");
+                return false;
+            }
+            return true;
+        }
+    </script>
+</body>
+</html>
